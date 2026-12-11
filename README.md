@@ -1,0 +1,2 @@
+# TechNews-CI
+CodeIgniter 
